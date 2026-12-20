@@ -35,7 +35,7 @@ export const projectData: ProjectItem[] = [
 
   {
     pic: "/projects/rickandmorty.png",
-    title: "Rick and Morty Page",
+    title: "Rick and Morty",
     slug: "r&m",
     product: "Character explorer",
     description:
